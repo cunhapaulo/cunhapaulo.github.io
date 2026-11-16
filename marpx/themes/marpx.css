@@ -235,7 +235,7 @@
 
   --marpx-theme-font-family: "Fira Sans Light", Faustina, Bookerly, Lora, sans-serif;
   --marpx-theme-font-size: 22pt;
-  --marpx-theme-letter-spacing: -0.0125px;
+  --marpx-theme-letter-spacing: -0.02px;
   --marpx-theme-figure-captiontext: "Figure ";
   --marpx-theme-figure-captiontext-color: var(--scarletRed-500);
   --marpx-theme-h1-font-size: 32pt;
@@ -1456,7 +1456,7 @@ section.quote p {
 }
 
 section.quote strong {
-  font-style: italic;
+  /* font-style: italic; */
   color: var(--marpx-quote-bold-color) !important;
 }
 
@@ -1492,7 +1492,7 @@ section.quote.dark p {
 }
 
 section.quote.dark strong {
-  font-style: italic;
+  /* font-style: italic; */
   color: var(--marpx-quote_dark-bold-color) !important;
 }
 
